@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void-dark: #000000;
+  --color-void-gray: #121212;
+  --color-void-accent: #00f3ff;
+  --color-void-accent2: #00f3ff;
+
+  --animate-fade-in: fadeIn 1s ease-in-out;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-void-dark text-white overflow-hidden m-0 p-0 w-full h-full;
+  }
+
+  #root {
+    @apply w-full h-full;
+  }
+}
+
+canvas {
+  touch-action: none;
+}
